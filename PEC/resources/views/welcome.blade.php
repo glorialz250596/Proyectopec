@@ -32,7 +32,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Cuidemos al planeta')</title>
-    <link rel="icon" type="image/x-icon" href="{{ asset('img/logo.png') }}">
+     <link rel="icon" type="image/x-icon" href="{{ asset('img/logo.png') }}">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">

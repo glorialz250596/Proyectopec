@@ -544,28 +544,29 @@
     <div class="container">
         <!-- Barra de navegación con enlaces a cada sección -->
         <header>
-            <nav>
-                <ul>
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#introduccion">Introducción</a></li>
-                    <li><a href="#beneficios">Beneficios</a></li>
-                    <li><a href="#especies">Especies</a></li>
-                    <li><a href="#plantar">Plantar</a></li>
-                    <li><a href="#acerca-de">Acerca de</a></li>
-                </ul>
-            </nav>
-        </header>
+    <nav>
+        <ul>
+            <li><a href="{{ route('inicio') }}" class="active">Inicio</a></li>
+            <li><a href="{{ route('introduccion') }}">Introducción</a></li>
+            <li><a href="{{ route('beneficios') }}">Beneficios</a></li>
+            <li><a href="{{ route('especies') }}">Especies</a></li>
+            <li><a href="{{ route('plantar') }}">Plantar</a></li>
+            <li><a href="{{ route('acerca') }}">Acerca de</a></li>
+        </ul>
+    </nav>
+</header>
 
         <!-- 1. SECCIÓN INICIO -->
         <section id="inicio" class="hero-section">
             <div class="left-column">
                 <h2 class="author-name">LUNA GONZÁLEZ GLORIA<br>SARAHI</h2>
+                <h1 class="author-name">Centro de Bachillerato Tecnoligico Agropecuario No.35 Leona Vicario<br>SARAHI</h1>
                 
                 <h1 class="main-title">Cuidemos al planeta</h1>
                 <p class="description">
                     La reforestación o siembra de árboles, es un conjunto de actividades que comprende la planeación, la operación, el control y la supervisión de todos los procesos involucrados en la plantación de árboles.
                 </p>
-                <a href="#introduccion" class="btn-cta">Explorar información ↓</a>
+                
             </div>
 
             <div class="right-column">
@@ -592,175 +593,7 @@
             </div>
         </section>
 
-        <!-- 2. SECCIÓN INTRODUCCIÓN -->
-        <section id="introduccion" class="section-block">
-            <div class="section-header">
-                <span class="section-tag">Contexto Ambiental</span>
-                <h2 class="section-title">Introducción a la Reforestación</h2>
-            </div>
-
-            <div class="intro-box">
-                <div class="intro-text">
-                    <h3>¿Por qué es urgente reforestar?</h3>
-                    <p>
-                        La pérdida acelerada de bosques y selvas a causa de la tala inmoderada, los incendios forestales y el crecimiento urbano ha puesto en riesgo el equilibrio ecológico de nuestro planeta.
-                    </p>
-                    <p>
-                        Reforestar no significa simplemente sembrar cualquier árbol; implica <strong>restaurar ecosistemas completos</strong> utilizando especies nativas adecuadas para el clima y tipo de suelo, asegurando su supervivencia y el regreso de la fauna local.
-                    </p>
-                </div>
-
-                <div class="intro-stats">
-                    <div class="stat-card">
-                        <span>22 kg</span>
-                        <small>de CO₂ absorbe un árbol adulto al año</small>
-                    </div>
-                    <div class="stat-card">
-                        <span>80%</span>
-                        <small>de la biodiversidad terrestre vive en bosques</small>
-                    </div>
-                    <div class="stat-card">
-                        <span>-4 °C</span>
-                        <small>reduce la temperatura en zonas arboladas</small>
-                    </div>
-                    <div class="stat-card">
-                        <span>100%</span>
-                        <small>vital para la recarga de mantos acuíferos</small>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. SECCIÓN BENEFICIOS -->
-        <section id="beneficios" class="section-block">
-            <div class="section-header">
-                <span class="section-tag">Impacto Positivo</span>
-                <h2 class="section-title">Beneficios de Plantar Árboles</h2>
-            </div>
-
-            <div class="benefits-grid">
-                <div class="benefit-card">
-                    <div class="benefit-icon">🌬️</div>
-                    <h3>Aire más limpio</h3>
-                    <p>Filtran partículas contaminantes, producen oxígeno y capturan gases de efecto invernadero.</p>
-                </div>
-
-                <div class="benefit-card">
-                    <div class="benefit-icon">💧</div>
-                    <h3>Ciclo del agua</h3>
-                    <p>Sus raíces evitan la erosión del suelo y permiten que el agua de lluvia se filtre al subsuelo.</p>
-                </div>
-
-                <div class="benefit-card">
-                    <div class="benefit-icon">🦜</div>
-                    <h3>Refugio de fauna</h3>
-                    <p>Brindan hogar, alimento y protección a aves, insectos polinizadores y pequeños mamíferos.</p>
-                </div>
-
-                <div class="benefit-card">
-                    <div class="benefit-icon">🌡️</div>
-                    <h3>Regulación térmica</h3>
-                    <p>Generan sombra natural y humedad ambiental, combatiendo las islas de calor en las ciudades.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. SECCIÓN ESPECIES -->
-        <section id="especies" class="section-block">
-            <div class="section-header">
-                <span class="section-tag">Flora Recomendada</span>
-                <h2 class="section-title">Especies Ideales para Reforestar</h2>
-            </div>
-
-            <div class="species-grid">
-                <!-- Especie 1 -->
-                <article class="species-card">
-                    <div class="species-img">
-                        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=80" alt="Encino">
-                    </div>
-                    <div class="species-body">
-                        <span class="species-badge">Clima Templado</span>
-                        <h3>Encino / Roble</h3>
-                        <span class="species-scientific">Quercus rugosa</span>
-                        <p>Árbol muy resistente y longevo. Sus raíces profundas protegen los suelos de montaña y sus bellotas alimentan a diversas especies silvestres.</p>
-                    </div>
-                </article>
-
-                <!-- Especie 2 -->
-                <article class="species-card">
-                    <div class="species-img">
-                        <img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=600&q=80" alt="Pino">
-                    </div>
-                    <div class="species-body">
-                        <span class="species-badge">Zonas Altas</span>
-                        <h3>Pino</h3>
-                        <span class="species-scientific">Pinus montezumae</span>
-                        <p>De rápido crecimiento y gran capacidad de adaptación. Es fundamental en proyectos de recuperación forestal y captura de carbono.</p>
-                    </div>
-                </article>
-
-                <!-- Especie 3 -->
-                <article class="species-card">
-                    <div class="species-img">
-                        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80" alt="Ahuehuete">
-                    </div>
-                    <div class="species-body">
-                        <span class="species-badge">Cerca de Ríos</span>
-                        <h3>Ahuehuete</h3>
-                        <span class="species-scientific">Taxodium mucronatum</span>
-                        <p>Árbol nacional de México. Ideal para restaurar riberas de ríos y zonas húmedas gracias a su extraordinaria resistencia y tamaño.</p>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- 5. SECCIÓN PLANTAR -->
-        <section id="plantar" class="section-block">
-            <div class="plant-container">
-                <div class="section-header" style="margin-bottom: 10px;">
-                    <span class="section-tag" style="background-color: #ffffff;">Guía Práctica</span>
-                    <h2 class="section-title">¿Cómo plantar un árbol correctamente?</h2>
-                </div>
-
-                <div class="steps-grid">
-                    <div class="step-card">
-                        <div class="step-number">1</div>
-                        <h4>Prepara la cepa</h4>
-                        <p>Cava un hoyo de aproximadamente 40 cm de ancho por 40 cm de profundidad en un lugar con buena luz solar.</p>
-                    </div>
-
-                    <div class="step-card">
-                        <div class="step-number">2</div>
-                        <h4>Retira la bolsa</h4>
-                        <p>Con cuidado, corta y retira la bolsa de vivero sin deshacer el cepellón de tierra que protege las raíces.</p>
-                    </div>
-
-                    <div class="step-card">
-                        <div class="step-number">3</div>
-                        <h4>Coloca y rellena</h4>
-                        <p>Pon el árbol derecho al centro del hoyo, rellena con tierra fértil y presiona suavemente para sacar el aire.</p>
-                    </div>
-
-                    <div class="step-card">
-                        <div class="step-number">4</div>
-                        <h4>Cajete y riego</h4>
-                        <p>Forma un borde circular de tierra alrededor para retener el agua y riégalo abundantemente.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 6. SECCIÓN ACERCA DE -->
-        <footer id="acerca-de" class="about-card">
-            <h3>Acerca de este Proyecto</h3>
-            <p>
-                Sitio web informativo dedicado a fomentar la conciencia ecológica, dar a conocer la importancia de la reforestación y brindar herramientas prácticas para el cuidado de nuestros bosques.
-            </p>
-            <div class="author-badge">
-                Desarrollado por: LUNA GONZÁLEZ GLORIA SARAHI
-            </div>
-        </footer>
-    </div>
+        
 
 </body>
 </html>
